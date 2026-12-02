@@ -275,6 +275,8 @@ From the developer's `Frame.svg`: Sumaq's body in a terracotta gradient, the dom
 
 **Next (the developer handles these):** remaining text changes; the `.com.ar` domain and final hosting (then drop `VISTA_PREVIA` so Google can index); Search Console + sitemap; Google profile category (hotel → cabins) and the site link. Optional: a redirect if the URL should say `sumaq-mayu`.
 
+**Next photo session (Dec 2, 2026, the developer's call: the phone heroes look bad because they're vertical crops of horizontal photos):** ask for a **vertical (9:16 or 2:3) twin of every hero shot**, from the same spot and moment as the horizontal one, subject centered with sky above for the text-free top and calm ground at the bottom for the title (the lower third gets the gradient + name). Sunny day, no pool hose, no people. Heroes: home (the park with the Uritorco), Sumaq front, Misky front, Galería (pool through flowers), Ubicación (sierras from the deck). Then `hero-vertical.jpg` stops being a crop.
+
 **Waiting on the family:** the confirmation of the Ubicación texts (Cómo llegar, Qué hay cerca); confirm beds (Sumaq 1 king + 4 singles? Misky's 5th guest?), the streaming list, whether to show the 40% deposit step, and the names on Google/Booking/Airbnb.
 
 **Later / ideas:**
