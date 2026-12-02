@@ -35,8 +35,18 @@ export default defineConfig({
       name: 'Instrument Sans',
       cssVariable: '--font-instrument-sans',
       weights: ['400 700'],
-      // la itálica real (el subtítulo de las cabañas): sin ella el navegador inclina la normal
-      styles: ['normal', 'italic'],
+      styles: ['normal'],
+      subsets: ['latin'],
+      fallbacks: ['system-ui', 'sans-serif'],
+    },
+    {
+      // Su itálica real, solo en 400 (el subtítulo de las cabañas): sin ella el navegador
+      // inclina la normal. Aparte y estática: la variable 400–700 pesa el triple y demoraba el LCP.
+      provider: fontProviders.fontsource(),
+      name: 'Instrument Sans',
+      cssVariable: '--font-instrument-sans-italica',
+      weights: ['400'],
+      styles: ['italic'],
       subsets: ['latin'],
       fallbacks: ['system-ui', 'sans-serif'],
     },

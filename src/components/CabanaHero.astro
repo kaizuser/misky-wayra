@@ -206,6 +206,12 @@ const respaldo = await getImage({ src: foto.src, width: 1280, format: "jpg" });
     line-height: 1.4;
   }
 
+  /* La itálica real de la Sans (se declara aparte, en 400, y no se precarga) */
+  .frase em {
+    font-family: var(--font-instrument-sans-italica);
+    font-style: italic;
+  }
+
   /* ---------- Al bajar: la foto sube más lento y se aleja apenas ----------
      Atado al scroll de la página, del principio hasta que el hero salió de la pantalla.
      Solo transform: lo resuelve la placa de video, sin trabajo extra. */

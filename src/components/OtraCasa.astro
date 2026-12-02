@@ -53,7 +53,14 @@ const vertical = foto.vertical
             {vertical.map((v) => (
               <source type={v.type} srcset={v.srcset} sizes="calc(100vw - 2rem)" />
             ))}
-            <img src={vertical[1].srcset.split(' ')[0]} alt={foto.alt} loading="lazy" decoding="async" />
+            <img
+              src={vertical[1].srcset.split(' ')[0]}
+              width={foto.vertical!.width}
+              height={foto.vertical!.height}
+              alt={foto.alt}
+              loading="lazy"
+              decoding="async"
+            />
           </picture>
         )
       }

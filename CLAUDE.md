@@ -273,6 +273,8 @@ From the developer's `Frame.svg`: Sumaq's body in a terracotta gradient, the dom
 
 ## 10. Backlog
 
+**Lighthouse Dec 2, 2026 (phone / desktop):** home 92 / 100, Sumaq 91 / 99, Misky 95 / 100, Entorno 96 / 100, Ubicación 98 / 100; accessibility, best practices and SEO 100 everywhere; CLS 0; TBT 0. **Baseline moved:** the Nov 25 build re-measured the same day on the updated Chromium gives home 92 / Sumaq 92, so the lower numbers vs Nov 24 are the tool, not the site. On phones the LCP element is the hero's text (Chrome ignores full-viewport images as LCP), so anything that delays the hero text (fonts) costs points. **Fonts:** preload only the upright Serif and Sans; the Sans italic (hero subtitles) is a separate static 400 face (`--font-instrument-sans-italica`, 18 KB) and is never preloaded: the variable italic (61 KB) preloaded on every page cost the home/Sumaq ~0.3 s of LCP. Also checked in the build: titles ≤ 60, descriptions ≤ 160, one h1, canonical, OG image, `lang="es-AR"`, alts everywhere, 0 broken internal links, sitemap + robots. Script: `npx lighthouse@12 …` (section 7).
+
 **Lighthouse Nov 24, 2026 (after the Misky/Sumaq/gallery additions), phone / desktop:** home 95 / 100, Sumaq 99 / 100, Misky 98 / 100, Galería 97 / 100, Ubicación 99 / 100; accessibility, best practices and SEO 100 everywhere; CLS 0; TBT 0 (one 60 ms run). Carousel photos are lazy: adding photos doesn't change the first load.
 
 **State (Nov 21, 2026): the site is essentially done.** Final mobile Lighthouse: home 95, Sumaq 99, Misky 98, Galería 97, Ubicación 99 (accessibility, best practices and SEO 100 everywhere; CLS 0); 0 broken internal links; every page has its share image (the home uses Sumaq's façade).
