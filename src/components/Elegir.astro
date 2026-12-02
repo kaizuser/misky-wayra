@@ -1,13 +1,58 @@
 ---
 /**
- * Elegí la tuya (solo en el inicio): el cierre del relato. Las dos casas lado a lado, cada una
- * lleva a su página: foto vertical grande, los datos clave en chico, el nombre en su color.
+ * Elegí la tuya (solo en el inicio): el cierre del relato. Una casa por fila, cada una lleva a
+ * su página: la foto del hero bien ancha (16:9, como se ve en su página), los datos clave en
+ * chico, el nombre en su color. En celulares, el recorte vertical del hero en 4:5 (una foto
+ * horizontal en una caja vertical se estira y se ve borrosa).
  */
-import { getCollection } from 'astro:content';
-import { Picture } from 'astro:assets';
-import { ruta } from '../lib/rutas';
+import { getCollection } from "astro:content";
+import { getImage } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import { ruta } from "../lib/rutas";
 
-const casas = (await getCollection('cabanas')).sort((a, b) => a.data.orden - b.data.orden);
+const casas = (await getCollection("cabanas")).sort(
+  (a, b) => a.data.orden - b.data.orden,
+);
+
+const CELULAR = "(width < 40rem)";
+const srcset = async (
+  src: ImageMetadata,
+  anchos: number[],
+  format: "avif" | "webp",
+) =>
+  (
+    await Promise.all(
+      anchos
+        .filter((a) => a <= src.width)
+        .map((width) => getImage({ src, width, format })),
+    )
+  )
+    .map((img) => `${img.src} ${img.attributes.width}w`)
+    .join(", ");
+
+const fotos = await Promise.all(
+  casas.map(async (c) => {
+    const { src, vertical } = c.data.foto;
+    const fuentes = await Promise.all([
+      ...(vertical
+        ? (["avif", "webp"] as const).map(async (format) => ({
+            media: CELULAR,
+            type: `image/${format}`,
+            srcset: await srcset(vertical, [480, 720, 960, 1200], format),
+            sizes: "calc(100vw - 2rem)",
+          }))
+        : []),
+      ...(["avif", "webp"] as const).map(async (format) => ({
+        media: undefined,
+        type: `image/${format}`,
+        srcset: await srcset(src, [800, 1200, 1600, 2000, 2560], format),
+        sizes: "(min-width: 76rem) 72rem, calc(100vw - 2.5rem)",
+      })),
+    ]);
+    const respaldo = await getImage({ src, width: 1200, format: "jpg" });
+    return { fuentes, respaldo };
+  }),
+);
 ---
 
 <section class="elegir" aria-labelledby="elegir-titulo">
@@ -16,36 +61,53 @@ const casas = (await getCollection('cabanas')).sort((a, b) => a.data.orden - b.d
     <h2 id="elegir-titulo">Elegí la tuya.</h2>
   </div>
   <div class="casas">
-    {
-      casas.map((c, i) => (
-        <a
-          class="casa"
-          href={ruta(`/cabanas/${c.id}/`)}
-          data-theme={c.data.tema}
-          style={`--retraso: ${i * 0.1}s`}
+    {casas.map((c, i) => (
+      <a
+        class="casa"
+        href={ruta(`/cabanas/${c.id}/`)}
+        data-theme={c.data.tema}
+        style={`--retraso: ${i * 0.1}s`}
+      >
+        <figure
+          style={`--encuadre: ${c.data.foto.encuadre}; --encuadre-celular: ${c.data.foto.vertical ? "50% 50%" : c.data.foto.encuadre}`}
+          data-revelar="foto"
         >
-          <figure style={`--encuadre: ${c.data.foto.vertical ? '50% 50%' : c.data.foto.encuadre}`} data-revelar="foto">
-            <Picture
-              src={c.data.foto.vertical ?? c.data.foto.src}
+          <picture>
+            {fotos[i].fuentes.map((f) => (
+              <source
+                media={f.media}
+                type={f.type}
+                srcset={f.srcset}
+                sizes={f.sizes}
+              />
+            ))}
+            <img
+              src={fotos[i].respaldo.src}
+              width={fotos[i].respaldo.attributes.width}
+              height={fotos[i].respaldo.attributes.height}
               alt={c.data.foto.alt}
-              formats={['avif', 'webp']}
-              widths={[600, 1000, 1200, 1400]}
-              sizes="(min-width: 76rem) 36rem, (min-width: 40rem) calc(50vw - 2.5rem), calc(100vw - 2rem)"
+              loading="lazy"
+              decoding="async"
             />
-          </figure>
-          <p class="eti" data-revelar="detalle">
-            {c.data.significado} · {c.data.datos.huespedes} huéspedes · {c.data.datos.superficie} m²
-          </p>
-          <p class="nombre" data-revelar>{c.data.nombre}</p>
-          <span class="conocer" data-revelar="detalle">Conocer la casa →</span>
-        </a>
-      ))
-    }
+          </picture>
+        </figure>
+        <p class="eti" data-revelar="detalle">
+          {c.data.significado} · {c.data.datos.huespedes} huéspedes ·{" "}
+          {c.data.datos.superficie} m²
+        </p>
+        <p class="nombre" data-revelar>
+          {c.data.nombre}
+        </p>
+        <span class="conocer" data-revelar="detalle">
+          Conocer la casa →
+        </span>
+      </a>
+    ))}
   </div>
 </section>
 
 <script>
-  import '../scripts/revelar';
+  import "../scripts/revelar";
 </script>
 
 <style>
@@ -79,8 +141,8 @@ const casas = (await getCollection('cabanas')).sort((a, b) => a.data.orden - b.d
 
   .casas {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-m);
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3xl);
   }
 
   .casa {
@@ -92,7 +154,7 @@ const casas = (await getCollection('cabanas')).sort((a, b) => a.data.orden - b.d
 
   figure {
     margin: 0 0 var(--space-s);
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
   }
 
@@ -135,8 +197,15 @@ const casas = (await getCollection('cabanas')).sort((a, b) => a.data.orden - b.d
 
   @media (width < 40rem) {
     .casas {
-      grid-template-columns: minmax(0, 1fr);
       gap: var(--space-2xl);
+    }
+
+    figure {
+      aspect-ratio: 4 / 5;
+    }
+
+    figure :global(img) {
+      object-position: var(--encuadre-celular);
     }
   }
 </style>
