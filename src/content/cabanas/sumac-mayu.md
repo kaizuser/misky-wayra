@@ -114,8 +114,8 @@ recorrido:
         alt: "Sumaq Mayu con la pileta adelante"
       - src: ../../assets/cabanas/sumac-mayu/jardin_01.jpg
         alt: "El ventanal en arco de Sumaq Mayu con el jazmín trepando"
-      - src: ../../assets/cabanas/sumac-mayu/pileta_04.jpg
-        alt: "El ventanal de Sumaq Mayu visto desde el borde de la pileta"
+      - src: ../../assets/cabanas/sumac-mayu/sumac-rosas.jpg
+        alt: "Sumaq Mayu y la pileta entre rosas rojas y un farol"
 
   - titulo: El living comedor
     texto: >-
