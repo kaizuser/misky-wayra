@@ -1,0 +1,13 @@
+// Cloudflare Workers (solo archivos estáticos): sirve lo que deja `npm run build` en dist/.
+// Sin código de servidor: es el sitio de Astro tal cual, en la red de Cloudflare.
+{
+  "name": "misky-wayra",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // las URLs terminan en "/" (trailingSlash: 'always'): /galeria → /galeria/
+    "html_handling": "auto-trailing-slash",
+    // una URL que no existe muestra nuestro 404.html, con estado 404
+    "not_found_handling": "404-page"
+  }
+}
