@@ -122,7 +122,7 @@ recorrido:
 
   - titulo: El living comedor
     texto: >-
-      Amplio y luminoso, cuenta con una mesa ideal para compartir comidas y momentos en familia, además de una salamandra para los días de invierno.
+      Ambiente luminoso, de paredes curvas y techo de madera, con salamandra Ñuke para el invierno, TV, WiFi exclusivo y streaming.
     fotos:
       - src: ../../assets/cabanas/misky-wayra/misky_comedor_03.jpg
         alt: "El comedor de Misky Wayra con techo de madera y ventanas al parque"
