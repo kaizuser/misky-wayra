@@ -10,7 +10,7 @@ frase: Del quechua _viento dulce_
 foto:
   src: ../../assets/cabanas/misky-wayra/hero.jpg
   vertical: ../../assets/cabanas/misky-wayra/hero-vertical.jpg
-  alt: Misky Wayra de frente, casa redonda de techo verde con la galería y el camino de ladrillo
+  alt: "Misky Wayra, casa redonda de adobe con techo verde: el frente con la pérgola y la galería con su mesa de campo bajo el jazmín"
   encuadre: 50% 55%
 
 datos:

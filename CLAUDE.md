@@ -283,12 +283,11 @@ From the developer's `Frame.svg`: Sumaq's body in a terracotta gradient, the dom
 
 **Next photo session (Dec 2, 2026, the developer's call: the phone heroes look bad because they're vertical crops of horizontal photos):** ask for a **vertical (9:16 or 2:3) twin of every hero shot**, from the same spot and moment as the horizontal one, subject centered with sky above for the text-free top and calm ground at the bottom for the title (the lower third gets the gradient + name). Sunny day, no pool hose, no people. Heroes: home (the park with the Uritorco), Sumaq front, Misky front, Galería (pool through flowers), Ubicación (sierras from the deck). Then `hero-vertical.jpg` stops being a crop.
 
-**Waiting on the family:** the confirmation of the Ubicación texts (Cómo llegar, Qué hay cerca); confirm beds (Sumaq 1 king + 4 singles? Misky's 5th guest?), the streaming list, whether to show the 40% deposit step, and the names on Google/Booking/Airbnb.
+**Confirmed by the family (Dec 2, 2026):** the cottage facts as they are on the site (beds, guests, streaming, booking steps) and the Ubicación texts. Still outside the site: the same name on Google/Booking/Airbnb (Sumaq is "Misky Wayra II" on Airbnb).
 
 **Later / ideas:**
 - Home story with both houses (Misky first, then Sumaq, the park, the surroundings).
 - Unlisted `/tu-llegada` guest page (`noindex`): check-in/out, exact directions, what to bring, rules, local tips.
 - Definitive emblem (maybe a designer).
 - "The page feels alive" (ambient motion, the place's real time of day, a night wink to the Uritorco UFO lore): only after structure and photos are final. Rules: almost subliminal, never moves text being read or the WhatsApp button, `transform`/`opacity` only, off under reduced motion, no sound.
-- Texts for "Qué hay cerca" and "Cómo llegar".
 - `.node-version` with `26` at the repo root.
