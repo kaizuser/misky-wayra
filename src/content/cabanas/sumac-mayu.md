@@ -61,6 +61,19 @@ plataformas:
 
 resenas:
   - texto: >-
+      Pasamos unos días increíbles, la casa (encantadora) está equipada con todo lo necesario para
+      relajar y disfrutar a pleno. Muy recomendado! José un genio, buena persona y siempre atento
+      si necesitábamos algo.
+    nombre: Franco
+    fecha: Noviembre de 2026
+    fuente: Airbnb
+  - texto: >-
+      Excelente experiencia, la casa es espectacular, está bien equipada y tiene un jardín y unas
+      vistas hermosas. De la atención nada que decir, José un fenómeno.
+    nombre: Juan Pedro
+    fecha: Septiembre de 2026
+    fuente: Airbnb
+  - texto: >-
       La casa es mágica! Está ubicada en un lugar increíble, tiene una energía única y fue muy
       agradable alojarnos.
     nombre: Daniela
@@ -71,12 +84,6 @@ resenas:
       todas las camas firmes y cómodos. Hermosa vista al cerro.
     nombre: Lucía
     fecha: Diciembre de 2025
-    fuente: Airbnb
-  - texto: >-
-      Excelente experiencia, la casa es espectacular, está bien equipada y tiene un jardín y unas
-      vistas hermosas. De la atención nada que decir, José un fenómeno.
-    nombre: Juan Pedro
-    fecha: Septiembre de 2026
     fuente: Airbnb
 
 recorrido:
@@ -102,15 +109,11 @@ recorrido:
         alt: "El ventanal en arco de cerca, con el jazmín y los canteros de flores"
       - src: ../../assets/cabanas/sumac-mayu/jardin_03.jpg
         alt: "Rosas rojas en primer plano y Sumaq Mayu al fondo"
-      - src: ../../assets/cabanas/sumac-mayu/sumac_frente_02.jpg
-        alt: "El camino de ladrillo hacia la entrada de Sumaq Mayu"
       - src: ../../assets/cabanas/sumac-mayu/sumac-pileta-4x5.jpg
         completa: ../../assets/cabanas/sumac-mayu/sumac-pileta.jpg
         alt: "Sumaq Mayu con la pileta adelante"
       - src: ../../assets/cabanas/sumac-mayu/jardin_01.jpg
         alt: "El ventanal en arco de Sumaq Mayu con el jazmín trepando"
-      - src: ../../assets/cabanas/sumac-mayu/sumac-rosas.jpg
-        alt: "Sumaq Mayu y la pileta entre rosas rojas y un farol"
       - src: ../../assets/cabanas/sumac-mayu/pileta_04.jpg
         alt: "El ventanal de Sumaq Mayu visto desde el borde de la pileta"
 

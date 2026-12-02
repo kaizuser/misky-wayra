@@ -2,7 +2,8 @@
 /**
  * Lo que dicen los huéspedes: reseñas reales de Booking/Airbnb, entre los
  * carruseles y la reserva, que es donde pesan al decidir. Tres citas en la serif, en columnas
- * entre líneas finas; debajo de cada una, el nombre, la fecha y de dónde viene.
+ * entre líneas finas; debajo de cada una, el nombre, la fecha y de dónde viene. Con cuatro,
+ * dos por fila (tres columnas dejarían una sola cita colgando).
  */
 interface Props {
   resenas: { texto: string; nombre: string; fecha: string; fuente: string }[];
@@ -17,7 +18,7 @@ const { resenas } = Astro.props;
       <h2 id="resenas-titulo" class="antetitulo" data-revelar>
         Lo que dicen los huéspedes
       </h2>
-      <div class="citas">
+      <div class:list={["citas", { pares: resenas.length % 2 === 0 && resenas.length % 3 !== 0 }]}>
         {resenas.map((resena, i) => (
           <figure class="cita" data-revelar style={`--retraso: ${(i * 0.1).toFixed(1)}s`}>
             <blockquote>
@@ -63,6 +64,11 @@ const { resenas } = Astro.props;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--space-xl);
+  }
+
+  .citas.pares {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-3xl);
   }
 
   .cita {
@@ -114,7 +120,8 @@ const { resenas } = Astro.props;
   }
 
   @media (width < 64rem) {
-    .citas {
+    .citas,
+    .citas.pares {
       grid-template-columns: minmax(0, 1fr);
     }
   }
