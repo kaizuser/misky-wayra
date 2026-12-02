@@ -35,7 +35,8 @@ export default defineConfig({
       name: 'Instrument Sans',
       cssVariable: '--font-instrument-sans',
       weights: ['400 700'],
-      styles: ['normal'],
+      // la itálica real (el subtítulo de las cabañas): sin ella el navegador inclina la normal
+      styles: ['normal', 'italic'],
       subsets: ['latin'],
       fallbacks: ['system-ui', 'sans-serif'],
     },
