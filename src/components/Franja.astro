@@ -20,7 +20,7 @@ const actual = (href: string) => (aqui === href ? 'page' : undefined);
 const links = [
   { href: ruta('/cabanas/sumac-mayu/'), texto: 'Sumaq Mayu', tema: 'mayu' },
   { href: ruta('/cabanas/misky-wayra/'), texto: 'Misky Wayra', tema: 'wayra' },
-  { href: ruta('/galeria/'), texto: 'Galería' },
+  { href: ruta('/galeria/'), texto: 'Entorno' },
   { href: ruta('/ubicacion-y-contacto/'), texto: 'Ubicación y contacto' },
 ];
 // En la página de una cabaña, "Consultar" ya pregunta por esa casa
@@ -39,7 +39,7 @@ const whatsapp = whatsappUrl(`¡Hola! Quería consultar disponibilidad en ${casa
       <Emblema variante="compacto" />
     </a>
     <div class="lado derecha">
-      <a href={ruta('/galeria/')} aria-current={actual(ruta('/galeria/'))}>Galería</a>
+      <a href={ruta('/galeria/')} aria-current={actual(ruta('/galeria/'))}>Entorno</a>
       <a href={ruta('/ubicacion-y-contacto/')} aria-current={actual(ruta('/ubicacion-y-contacto/'))}>
         Ubicación y contacto
       </a>

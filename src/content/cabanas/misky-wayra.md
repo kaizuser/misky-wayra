@@ -5,7 +5,7 @@ tema: wayra
 orden: 2
 seoTitle: La casa Misky Wayra, cabaña de adobe en Capilla del Monte
 seoDescription: La primera casa del complejo. Adobe, 80 m², dos dormitorios y galería con parrilla, para 4 o 5 personas, en un parque con vista a los cerros.
-frase: Donde empezó todo. Adobe, cal y un techo verde bajo los cerros.
+frase: Del quechua _viento dulce_
 
 foto:
   src: ../../assets/cabanas/misky-wayra/hero.jpg
@@ -82,7 +82,7 @@ resenas:
 recorrido:
   - titulo: La casa y la galería
     texto: >-
-      Una galería amplia con mesa de campo para ocho, parrilla propia y vista al parque.
+      Una galería amplia con mesa de campo para cuatro, parrilla propia y vista al parque.
     fotos:
       - src: ../../assets/cabanas/misky-wayra/misky_frente_01.jpg
         alt: "El camino de ladrillo hacia la entrada de Misky Wayra, bajo la pérgola"
@@ -122,7 +122,7 @@ recorrido:
 
   - titulo: El living comedor
     texto: >-
-      Un ambiente luminoso, de paredes curvas y techo de madera, con salamandra Ñuke para las noches frescas, TV, WiFi exclusivo y streaming.
+      Amplio y luminoso, cuenta con una mesa ideal para compartir comidas y momentos en familia, además de una salamandra para los días de invierno.
     fotos:
       - src: ../../assets/cabanas/misky-wayra/misky_comedor_03.jpg
         alt: "El comedor de Misky Wayra con techo de madera y ventanas al parque"
@@ -145,7 +145,7 @@ recorrido:
 
   - titulo: La cocina
     texto: >-
-      Cocina completa con horno eléctrico, heladera, vajilla para todos y lo necesario para cocinar como en casa.
+      Cocina completa con barra, cocina a gas con horno, heladera y todo lo necesario para un grupo de cuatro.
     fotos:
       - src: ../../assets/cabanas/misky-wayra/misky_cocina_01.jpg
         alt: "La cocina de Misky Wayra con mesada de piedra y alacena de madera"

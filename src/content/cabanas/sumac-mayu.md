@@ -5,7 +5,7 @@ tema: mayu
 orden: 1
 seoTitle: Sumaq Mayu, cabaña de adobe en Capilla del Monte
 seoDescription: Casa de adobe de 140 m² con cúpula y ventanal en arco, para hasta 6 personas. Tres dormitorios, playroom y parque con vista a los cerros.
-frase: Una casa de adobe de formas suaves, con cúpula y un gran ventanal en arco.
+frase: Del quechua _río hermoso_
 
 foto:
   src: ../../assets/cabanas/sumac-mayu/hero.jpg
@@ -89,7 +89,7 @@ resenas:
 recorrido:
   - titulo: La casa
     texto: >-
-      Paredes de adobe, una cúpula que corona el playroom y un ventanal en arco que llena la casa de luz. La pileta está a unos pasos.
+      Diseño único, paredes de adobe y un invernadero con vista a la pileta y al cerro Uritorco.
     fotos:
       - src: ../../assets/cabanas/sumac-mayu/sumac-frente-4x5.jpg
         completa: ../../assets/cabanas/sumac-mayu/sumac-frente.jpg
@@ -119,7 +119,7 @@ recorrido:
 
   - titulo: El living comedor
     texto: >-
-      Un living comedor amplio, con vigas de madera, nichos en arco y salamandra. TV, WiFi exclusivo y streaming incluidos.
+      Amplio y luminoso, cuenta con una mesa ideal para compartir comidas y momentos en familia, además de una salamandra para los días de invierno.
     fotos:
       - src: ../../assets/cabanas/sumac-mayu/sumac_comedor_06.jpg
         alt: "El comedor de Sumaq Mayu: mesa para seis bajo las vigas de madera y nichos en arco"
@@ -157,7 +157,7 @@ recorrido:
 
   - titulo: La cúpula
     texto: >-
-      Arriba, bajo la cúpula, un playroom de 50 m² con sillones y TV: ideal para los chicos o para una tarde de lectura.
+      Un playroom de 50 m² con sillones, TV, WiFi exclusivo y streaming incluidos: ideal para los chicos o para una tarde de lectura.
     fotos:
       - src: ../../assets/cabanas/sumac-mayu/sumac_escalera_01.jpg
         alt: "La escalera de madera que sube a la cúpula de Sumaq Mayu"
