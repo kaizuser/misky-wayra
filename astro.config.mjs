@@ -3,8 +3,8 @@ import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 // Dominio: por variable de entorno (GitHub Pages, Cloudflare). Si falta o no es una URL válida, el
-// provisorio: una variable mal cargada no frena el build (solo afecta canonical y sitemap).
-const SITIO_URL = URL.canParse(process.env.SITIO_URL ?? '') ? process.env.SITIO_URL : 'https://miskywayra.com.ar';
+// dominio real: una variable mal cargada no frena el build (solo afecta canonical y sitemap).
+const SITIO_URL = URL.canParse(process.env.SITIO_URL ?? '') ? process.env.SITIO_URL : 'https://miskywayra.com';
 
 export default defineConfig({
   // Dominio y subcarpeta. La vista previa de GitHub Pages los cambia por variables de entorno
