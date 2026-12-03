@@ -277,6 +277,15 @@ From the developer's `Frame.svg`: Sumaq's body in a terracotta gradient, the dom
 
 ## 10. Backlog
 
+**Next session, start here (left Dec 3, 2026; the site is live at https://miskywayra.com):**
+1. **Search Console** (parents' Google account): the sitemap `https://miskywayra.com/sitemap-index.xml` was submitted Dec 3 and showed "No se ha podido obtener" (normal at first; Googlebot gets 200). Check it reads "Correcto" with 5 URLs; if still failing after 3–4 days, look at the error detail. Indexing was requested for the home and both cottages.
+2. **From ~Dec 17–24:** review Search Console together: indexed pages, queries, clicks; adjust page texts if a query shows up that the page doesn't answer.
+3. **Accounts:** add a parent as member of the Cloudflare account (Manage Account → Members); the developer to be added as owner in Search Console (Configuración → Usuarios y permisos).
+4. **The father** handles the Google profile (category hotel → "Cabaña" / "Complejo de cabañas", website `https://miskywayra.com`) and the link in the Instagram bio (`miskywayra.com`): ask whether it's done.
+5. **When photos arrive:** the new session (sunny, vertical hero twins, no hose/people, full resolution; brief below) → swap heroes, re-run Lighthouse.
+6. **Optional:** turn off the GitHub Pages preview (redundant now; noindex, harmless); register `miskywayra.com.ar` only to redirect; same name on Airbnb (Sumaq is "Misky Wayra II"); `/tu-llegada` guest page; definitive emblem.
+
+
 **Lighthouse Dec 2, 2026 (phone / desktop):** home 92 / 100, Sumaq 91 / 99, Misky 95 / 100, Entorno 96 / 100, Ubicación 98 / 100; accessibility, best practices and SEO 100 everywhere; CLS 0; TBT 0. **Baseline moved:** the Nov 25 build re-measured the same day on the updated Chromium gives home 92 / Sumaq 92, so the lower numbers vs Nov 24 are the tool, not the site. On phones the LCP element is the hero's text (Chrome ignores full-viewport images as LCP), so anything that delays the hero text (fonts) costs points. **Fonts:** preload only the upright Serif and Sans; the Sans italic (hero subtitles) is a separate static 400 face (`--font-instrument-sans-italica`, 18 KB) and is never preloaded: the variable italic (61 KB) preloaded on every page cost the home/Sumaq ~0.3 s of LCP. Also checked in the build: titles ≤ 60, descriptions ≤ 160, one h1, canonical, OG image, `lang="es-AR"`, alts everywhere, 0 broken internal links, sitemap + robots. Script: `npx lighthouse@12 …` (section 7).
 
 **Lighthouse Nov 24, 2026 (after the Misky/Sumaq/gallery additions), phone / desktop:** home 95 / 100, Sumaq 99 / 100, Misky 98 / 100, Galería 97 / 100, Ubicación 99 / 100; accessibility, best practices and SEO 100 everywhere; CLS 0; TBT 0 (one 60 ms run). Carousel photos are lazy: adding photos doesn't change the first load.
