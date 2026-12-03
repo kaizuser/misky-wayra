@@ -22,6 +22,7 @@ Shared: 3,000 m² park with fruit and native trees, pool (in season), decks, fir
 
 **Standing instructions:**
 - **Commit and push without asking** (Nov 1, 2026): anything the developer asked for or approved in the conversation gets committed and pushed to `master` right away. Pushing redeploys the GitHub Pages preview. Still ask before anything not discussed, or before destructive git operations (force push, rewriting history, deleting branches).
+- **No attribution in commits** (Dec 2, 2026): no `Co-Authored-By` or any author/credit line in commit messages or PRs. The developer doesn't sign his work either; same criterion for both.
 - **Quality over quantity** (Nov 1, 2026): when we take something on, go deep and polish it until it's solid before moving on. Fewer, better changes.
 - **Restraint:** add one detail at a time, check it on desktop and mobile, keep it only if it serves the place. If it competes with the photos, it goes.
 - Objective, analytical answers with honest trade-offs; concrete files and code; mockups to judge ideas; no overengineering.
